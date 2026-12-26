@@ -19,7 +19,7 @@
   --accent-warm: #f59e0b;
   --text: #f0f4ff;
   --text-muted: #8892a4;
-  --text-dim: #4a5568;
+  --text-dim: #8b98ad;
   --card-bg: rgba(17,24,39,0.8);
   --glow: rgba(0,212,170,0.15);
 }
@@ -1205,6 +1205,7 @@ footer {
 
 /* ─── ACTIVE NAV STATE ─── */
 .nav-links a.active { color: var(--accent); }
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -1380,7 +1381,7 @@ footer {
             </div>
             <div class="form-group">
               <label class="form-label-custom">Category *</label>
-              <select class="form-select-custom" required>
+              <select class="form-select-custom" aria-label="Type" required>
                 <option value="" disabled selected>Select category</option>
                 <optgroup label="Electronics">
                   <option>Mobile / Tablet / Laptop</option>
