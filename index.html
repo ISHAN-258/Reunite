@@ -1224,7 +1224,6 @@ footer {
       <li><a href="#announcements">Updates</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#enquiry">Contact</a></li>
-      <li><a href="/Admin/Login" class="nav-cta"><i class="bi bi-shield-lock-fill"></i> Admin</a></li>
     </ul>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
       <i class="bi bi-list"></i>
@@ -1642,6 +1641,8 @@ footer {
   </div>
 </section>
 
+<p style="text-align:center;padding:1rem 1.5rem;margin:0;background:#3b2f05;color:#ffe08a">Old demo, no longer updated. The numbers, items and contact details are samples, and the forms send nothing. Newer version: <a href="https://ishan-258.github.io/Lost-and-found-site/" style="color:inherit;text-decoration:underline">Campus Lost &amp; Found</a></p>
+
 <!-- ═══════════════ FOOTER ═══════════════ -->
 <footer>
   <div class="footer-inner">
@@ -1667,7 +1668,6 @@ footer {
           <li><a href="#report"><i class="bi bi-plus-circle"></i> Report Lost Item</a></li>
           <li><a href="#gallery"><i class="bi bi-images"></i> Browse Gallery</a></li>
           <li><a href="#enquiry"><i class="bi bi-envelope"></i> Send Enquiry</a></li>
-          <li><a href="/Admin/Login"><i class="bi bi-shield-lock"></i> Admin Login</a></li>
           <li><a href="#faq"><i class="bi bi-question-circle"></i> FAQ</a></li>
         </ul>
       </div>
@@ -1781,17 +1781,17 @@ function showToast(msg) {
 // ─── FORM HANDLERS ───
 function handleReportSubmit(e) {
   e.preventDefault();
-  showToast('Report submitted! Admin will review shortly.');
+  showToast('Demo only: nothing was sent or saved.');
   e.target.reset();
 }
 function handleEnquirySubmit(e) {
   e.preventDefault();
-  showToast('Enquiry sent! We\'ll contact you within 24 hours.');
+  showToast('Demo only: nothing was sent or saved.');
   e.target.reset();
 }
 function handleClaimSubmit(e) {
   e.preventDefault();
-  showToast('Claim submitted! Admin will verify and contact you.');
+  showToast('Demo only: nothing was sent or saved.');
   closeModal();
   e.target.reset();
 }
